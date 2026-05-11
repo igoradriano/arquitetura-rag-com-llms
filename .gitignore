@@ -1,0 +1,32 @@
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local vector database artifacts
+Projeto1/chroma_regras_futebol/
+Projeto3/chroma_rh/
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/*.log

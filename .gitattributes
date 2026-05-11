@@ -1,0 +1,8 @@
+# Normalize line endings
+* text=auto
+
+# Jupyter notebooks - keep LF to avoid diff noise
+*.ipynb text eol=lf
+
+# Python files - keep LF
+*.py text eol=lf
